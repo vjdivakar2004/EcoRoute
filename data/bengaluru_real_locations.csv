@@ -1,0 +1,31 @@
+delivery_id,location_name,address,city,state,pincode,latitude,longitude,package_weight,priority,status
+BLR001,Snack Corner,Bannerghatta Road,Bengaluru,Karnataka,,12.8984603,77.6010688,1.0,Normal,Pending
+BLR002,Miniso,"419, 27th Main Road",Bangalore,Karnataka,560034,12.9185225,77.6518418,1.0,Normal,Pending
+BLR003,Gangothri Residency,Outer Ring Road,Bengaluru,Karnataka,,12.9212938,77.6635656,1.0,Normal,Pending
+BLR004,Ringview Residency,Outer Ring Road,Bengaluru,Karnataka,,12.9214046,77.6639051,1.0,Normal,Pending
+BLR005,Evolve Electronic City,Velankani Drive,Bangalore,Karnataka,560100,12.8456194,77.6588954,1.0,Normal,Pending
+BLR006,Canara Bank Holiday Home,2nd Main Road,Bengaluru,Karnataka,,12.9316521,77.5907098,1.0,Normal,Pending
+BLR007,ICICI Bank,Elephant Cave Road,Bengaluru,Karnataka,560011,12.9331091,77.5835191,1.0,Normal,Pending
+BLR008,Bharat Petroleum,Elephant Cave Road,Bengaluru,Karnataka,,12.9365895,77.5804447,1.0,Normal,Pending
+BLR009,Sukh Sagar,Mahayogi Vemana Road,Bengaluru,Karnataka,,12.9333646,77.6230728,1.0,Normal,Pending
+BLR010,Apollo Hospital,"74/1, Outer Ring Road","Belandur, Bangalore",Karnataka,560037,12.9263714,77.6765455,1.0,Normal,Pending
+BLR011,Citibank ATM Jayanagar 7th Block,Kanakapura Road,Bengaluru,Karnataka,,12.9238284,77.5763354,1.0,Normal,Pending
+BLR012,ICICI Bank,80 Feet Road,Bengaluru,Karnataka,,12.9353555,77.6148616,1.0,Normal,Pending
+BLR013,Bharat Petroleum,80 Feet Road,Bengaluru,Karnataka,,12.9356671,77.6144578,1.0,Normal,Pending
+BLR014,Narayana Hrudayalaya Dental Clinic,Outer Ring Road,Bengaluru,Karnataka,,12.9155759,77.6349897,1.0,Normal,Pending
+BLR015,State Bank of India,Outer Ring Road,Bengaluru,Karnataka,,12.9156177,77.6347321,1.0,Normal,Pending
+BLR016,Spencers Express,7th Cross Road,Bangalore,Karnataka,560071,12.9591813,77.6382984,1.0,Normal,Pending
+BLR017,Nandhini,100 Feet Road,Bengaluru,Karnataka,,12.9619513,77.6419064,1.0,Normal,Pending
+BLR018,Axis Bank,HAL Airport Road,Bengaluru,Karnataka,,12.9601353,77.6431187,1.0,Normal,Pending
+BLR019,Drapes Avenue,"279, Inner Ring Road",Bengaluru,Karnataka,,12.9559416,77.6412371,1.0,Normal,Pending
+BLR020,KFC,100 Feet Road( S K Karim Khan Road),Bengaluru,Karnataka,,12.9781109,77.6385637,1.0,Normal,Pending
+BLR021,Cauvery Arts And Crafts Emporium,M G Road,Bengaluru,Karnataka,,12.9748429,77.608086,1.0,Normal,Pending
+BLR022,Kotak Mahindra Bank,HAL Airport Road,Bengaluru,Karnataka,,12.9600367,77.6452495,1.0,Normal,Pending
+BLR023,Citibank,HAL Airport Road,Bengaluru,Karnataka,,12.9600398,77.6452145,1.0,Normal,Pending
+BLR024,Ashwin Pharma,HAL Airport Road,Bengaluru,Karnataka,,12.9600171,77.6454021,1.0,Normal,Pending
+BLR025,Simply Native,Paramahansa Yogananda Road,Bengaluru,Karnataka,,12.9651393,77.6383211,1.0,Normal,Pending
+BLR026,Subway,Indiranagar Double Road,Bengaluru,Karnataka,,12.9637134,77.6403936,1.0,Normal,Pending
+BLR027,TVS Sundaram Motors,"107, Kasturba Road",Bangalore,Karnataka,560 001,12.9737535,77.5959935,1.0,Normal,Pending
+BLR028,Standard Chartered,Graphite India Road,Bengaluru,Karnataka,,12.9853637,77.7081623,1.0,Normal,Pending
+BLR029,Thom's Bakery,"# 1/2, Wheeler Road",Bengaluru,Karnataka,560005,12.9915471,77.614181,1.0,Normal,Pending
+BLR030,Koshy's,"39, Saint Mark's Road",Bangalore,Karnataka,560001,12.9756318,77.6014761,1.0,Normal,Pending
